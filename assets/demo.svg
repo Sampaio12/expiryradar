@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<text x="20" y="32" font-family="monospace" font-size="16" fill="#e6edf3" font-weight="bold">$ expiryradar list</text>
+<text x="20" y="62" font-family="monospace" font-size="13.5" fill="#f85149">209c18efeed2  2026-12-10  EXPIRED    -21d  warranty     Laptop warranty</text>
+<text x="20" y="84" font-family="monospace" font-size="13.5" fill="#d29922">53e779bc659b  2027-01-05  EXPIRING     5d  certificate  TLS certificate api.example.com</text>
+<text x="20" y="106" font-family="monospace" font-size="13.5" fill="#d29922">d969ed937184  2027-01-15  EXPIRING    15d  domain       Domain example.com</text>
+<text x="20" y="128" font-family="monospace" font-size="13.5" fill="#3fb950">62d68de3437c  2027-02-01  OK          32d  subscription Antivirus subscription</text>
+<text x="20" y="150" font-family="monospace" font-size="13.5" fill="#3fb950">cabdc0544017  2028-03-20  OK         445d  document     Passport</text>
+<text x="20" y="178" font-family="monospace" font-size="12" fill="#8b949e">ExpiryRadar 1.0.0 — demo with EXPIRYRADAR_TODAY=2026-12-31 — real captured output</text>
+</svg>

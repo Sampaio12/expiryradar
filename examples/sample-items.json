@@ -1,0 +1,43 @@
+[
+  {
+    "auto_renew": true,
+    "category": "domain",
+    "cost": 14.99,
+    "expires_on": "2027-01-15",
+    "name": "Domain example.com",
+    "notes": "Registrar: renew before the grace period ends",
+    "owner": "ops",
+    "remind_days": 45
+  },
+  {
+    "category": "certificate",
+    "expires_on": "2027-01-05",
+    "name": "TLS certificate api.example.com",
+    "notes": "Let's Encrypt, auto-renewed by certbot — verify the cron job",
+    "owner": "ops",
+    "remind_days": 30
+  },
+  {
+    "category": "document",
+    "expires_on": "2028-03-20",
+    "name": "Passport",
+    "owner": "personal",
+    "remind_days": 180
+  },
+  {
+    "category": "warranty",
+    "expires_on": "2026-12-10",
+    "name": "Laptop warranty",
+    "notes": "Already expired in the demo timeline — shows the EXPIRED state",
+    "owner": "personal",
+    "remind_days": 30
+  },
+  {
+    "category": "subscription",
+    "cost": 59.9,
+    "expires_on": "2027-02-01",
+    "name": "Antivirus subscription",
+    "owner": "personal",
+    "remind_days": 14
+  }
+]
