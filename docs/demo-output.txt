@@ -1,0 +1,37 @@
+$ expiryradar import examples/sample-items.json
+imported 5 item(s)
+
+$ expiryradar list
+209c18efeed2  2026-12-10  EXPIRED    -21d  warranty     Laptop warranty
+53e779bc659b  2027-01-05  EXPIRING     5d  certificate  TLS certificate api.example.com
+d969ed937184  2027-01-15  EXPIRING    15d  domain       Domain example.com
+62d68de3437c  2027-02-01  OK          32d  subscription Antivirus subscription
+cabdc0544017  2028-03-20  OK         445d  document     Passport
+
+$ expiryradar check   (exit code shown next line)
+ALERT 209c18efeed2  2026-12-10  EXPIRED    -21d  warranty     Laptop warranty
+ALERT 53e779bc659b  2027-01-05  EXPIRING     5d  certificate  TLS certificate api.example.com
+ALERT d969ed937184  2027-01-15  EXPIRING    15d  domain       Domain example.com
+exit=3
+
+$ expiryradar stats
+{
+  "total_active": 5,
+  "archived": 0,
+  "by_status": {
+    "EXPIRED": 1,
+    "EXPIRING": 2,
+    "OK": 2
+  },
+  "by_category": {
+    "certificate": 1,
+    "document": 1,
+    "domain": 1,
+    "subscription": 1,
+    "warranty": 1
+  },
+  "expiring_next_30_days": 2,
+  "expiring_next_90_days": 3,
+  "total_cost": 74.89,
+  "today": "2026-12-31"
+}
